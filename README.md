@@ -9,7 +9,6 @@ An iOS-first social outing and group coordination app built with **SwiftUI** and
 
 * **Outing Planner & Cards:** Create, customize, and RSVP to upcoming group outings with time, location, and itinerary details.
 * **Live Friend Map:** Real-time location sharing during active outings using **MapKit** so everyone arrives smoothly.
-* **Smart Bill Splitting:** Log shared group expenses and automatically calculate who owes whom at the end of the trip.
 * **Shared Photo Memories:** A collaborative gallery tied to each outing where attendees can upload and revisit moments together.
 
 ---
