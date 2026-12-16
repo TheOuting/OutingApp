@@ -7,7 +7,7 @@ struct OnboardingSlide: Identifiable {
     let subtitle: String
 }
 
-struct onbording: View {
+struct Onbording: View {
     @State private var currentPage = 0
     
     // Coral/orange accent color
@@ -167,8 +167,4 @@ struct onbording: View {
         }
         .preferredColorScheme(.dark)
     }
-}
-
-#Preview {
-    onbording()
 }
